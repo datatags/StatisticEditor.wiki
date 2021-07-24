@@ -1,3 +1,4 @@
+Last updated for MC 1.17.1
 |Vanilla name|Spigot name|
 |------------|-----------|
 minecraft:animals_bred|ANIMALS_BRED
